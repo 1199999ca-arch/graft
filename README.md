@@ -325,4 +325,4 @@ Apple Silicon only. Install [Tart](https://tart.run) first (`brew install cirrus
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+installs the CLI tooMIT — see [LICENSE](LICENSE).
